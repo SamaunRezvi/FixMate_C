@@ -173,6 +173,10 @@ with your normal environment after stopping the fixture audit.
 
 next, react, react-dom, tailwindcss, better-auth, date-fns, lucide-react, sonner, and the shadcn/ui component set (radix primitives, class-variance-authority, clsx, tailwind-merge)
 
+## License
+
+The source code is released under the [MIT License](LICENSE). Copyright (c) 2026 Samaun Rezvi.
+
 <div align="center">
 
 **FIXMATE**
